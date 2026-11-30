@@ -1,26 +1,18 @@
-<div align="center">
+# IFieryCool
 
-# 🔥 IFieryCool · Data & Machine Learning
+Veri analizi ve makine öğrenmesi üzerine çalışıyorum.
 
-**Veri analiziyle ilgileniyorum ve makine öğrenmesi pratiğimi geliştiriyorum.**
+## ML notebook'ları
 
-</div>
+| Notebook | Konu |
+| --- | --- |
+| [Wine Classification](01-wine-classification.ipynb) | Lojistik regresyon |
+| [Linear Regression · BMI](02-diabetes-regression.ipynb) | Tek değişkenli doğrusal regresyon |
+| [Customer Segmentation](03-customer-segmentation.ipynb) | KMeans |
 
-Burada küçük veri problemlerini uçtan uca çalışıyorum. Her notebook veriyi incelemekle başlıyor, ölçülebilir bir sonuçla bitiyor ve çözümü baştan kurmak için açık adımlar içeriyor.
-
-| Proje | Seviye | Odak |
-| --- | --- | --- |
-| [01 · Şarap sınıflandırması](01-wine-classification.ipynb) | Kolay | Lojistik regresyon, makro F1, hata matrisi |
-| [02 · Regresyon ve model seçimi](02-diabetes-regression.ipynb) | Kolay–orta | Ridge, çapraz doğrulama, MAE |
-| [03 · Müşteri segmentasyonu](03-customer-segmentation.ipynb) | Orta | KMeans, silhouette, küme profilleri |
-
-### Notebook’ları çalıştır
-
-Python ortamında bağımlılıkları yükle ve JupyterLab’i başlat.
+**Kütüphaneler:** pandas, NumPy, Matplotlib, Seaborn, scikit-learn
 
 ```bash
 python -m pip install -r requirements.txt
 python -m jupyter lab
 ```
-
-Notebook’ları sırayla aç ve **Run All** ile çalıştır. Tekrar pratik yapmak için her notebook’un sonundaki **Baştan yap** bölümünü kullan.
